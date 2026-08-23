@@ -30,3 +30,7 @@ Open `http://localhost:3000`.
 The prototype uses deterministic statistical heuristics for live-demo reliability. It compares the current interaction vector against the user's baseline and generates a risk score, threshold decision, and plain-language reasoning.
 
 In production, the same event stream would feed a trained sequence model, such as an LSTM or graph-based model over keystroke and pointer sequences, with privacy controls, drift monitoring, and risk-policy calibration.
+
+## My Build Process / Challenges
+
+I started by framing the product around a simple hackathon story: traditional fraud systems usually react after transaction details look suspicious, but Silent Signal watches how the checkout is being filled before the payment is completed. That made the main goal clear: the demo needed to show a normal user getting approved and an attacker-like session getting blocked in a way judges could understand instantly.
