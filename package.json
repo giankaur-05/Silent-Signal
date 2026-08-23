@@ -1,0 +1,17 @@
+{
+  "name": "silent-signal",
+  "version": "1.0.0",
+  "description": "Behavioral biometric fraud detection demo for fintech checkout flows.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "fraud-detection",
+    "behavioral-biometrics",
+    "fintech",
+    "hackathon"
+  ],
+  "author": "",
+  "license": "MIT"
+}

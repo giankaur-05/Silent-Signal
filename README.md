@@ -1,0 +1,32 @@
+# Silent Signal
+
+Silent Signal is a full-stack behavioral biometric fraud detection prototype for a fintech checkout flow. It demonstrates how interaction behavior can help detect account takeover before payment authorization, even when an attacker has valid credentials.
+
+## Run
+
+```bash
+npm start
+```
+
+Open `http://localhost:3000`.
+
+## Demo Flow
+
+1. Enroll the demo user with three natural checkout samples.
+2. Run a normal verification attempt and show the low-risk approval.
+3. Run **Simulate attacker** and show the same checkout getting blocked because the behavior no longer matches the enrolled user.
+4. Open **Analyst dashboard** to review the audit trail and explainability breakdown.
+
+## What Is Captured
+
+- Keystroke intervals per field
+- Field completion times
+- Backspace and correction count
+- Mouse speed, direction changes, hover delay, and path linearity
+- Total session duration
+
+## Scoring
+
+The prototype uses deterministic statistical heuristics for live-demo reliability. It compares the current interaction vector against the user's baseline and generates a risk score, threshold decision, and plain-language reasoning.
+
+In production, the same event stream would feed a trained sequence model, such as an LSTM or graph-based model over keystroke and pointer sequences, with privacy controls, drift monitoring, and risk-policy calibration.

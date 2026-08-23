@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "user_id": "demo-user",
+      "name": "Aarav Mehta",
+      "baseline_samples": [],
+      "baseline_established": false
+    }
+  ],
+  "sessions": [],
+  "assessments": []
+}
